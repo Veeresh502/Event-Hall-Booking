@@ -1,0 +1,368 @@
+.auditorium-details-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.details-header h1 {
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+.hall-dept {
+  color: var(--text-gray);
+  font-size: 1.1rem;
+}
+
+.details-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+}
+
+.hall-info-card h2,
+.calendar-card h2 {
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+  border-bottom: 2px solid var(--bg-light);
+  padding-bottom: 0.5rem;
+}
+
+.info-grid {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.info-item {
+  font-size: 1.05rem;
+  color: var(--text-dark);
+}
+
+.info-item strong {
+  color: var(--text-gray);
+  margin-right: 0.5rem;
+}
+
+.equipment-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.equipment-tag {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.9rem;
+  border: 1px solid var(--border-color);
+}
+
+.restriction-notice {
+  margin-top: 2rem;
+  padding: 1rem;
+  background-color: #fff5f5;
+  border: 1px solid #feb2b2;
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--error-color);
+}
+
+.restriction-notice h3 {
+  color: var(--error-color);
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.restriction-notice p {
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.calendar-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.calendar-nav button {
+  background: none;
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--text-dark);
+  transition: all 0.2s;
+}
+
+.calendar-nav button:hover {
+  background-color: var(--bg-light);
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.calendar-nav span {
+  font-weight: 600;
+  min-width: 140px;
+  text-align: center;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.calendar-day-header {
+  background-color: var(--bg-light);
+  padding: 0.75rem;
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-gray);
+}
+
+.calendar-day {
+  background-color: white;
+  min-height: 80px;
+  padding: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  position: relative;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 14px;
+  border: 1px solid transparent;
+}
+
+.calendar-day:hover:not(.empty) {
+  background-color: #FFECEC;
+  transform: translateY(-1px);
+}
+
+.calendar-day.has-events {
+  background: #FFF3F3;
+  border: 1px solid #F2B8B8;
+}
+
+.calendar-day.empty {
+  background-color: #fafafa;
+  cursor: default;
+}
+
+.day-number {
+  font-weight: 700;
+  font-size: 16px;
+  color: #333333;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.event-indicators {
+  display: flex;
+  gap: 4px;
+  margin-top: 4px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.event-dot,
+.calendar-event-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.status-approved {
+  background-color: var(--success-color);
+  color: #fff;
+}
+
+.status-pending,
+.status-pending_hod,
+.status-pending_principal,
+.status-pending_registrar {
+  background-color: var(--warning-color);
+  color: #212529;
+}
+
+.status-rejected {
+  background-color: var(--error-color);
+  color: #fff;
+}
+
+.calendar-legend {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  justify-content: flex-end;
+  font-size: 0.9rem;
+  color: var(--text-gray);
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 0.5rem;
+}
+
+/* Improved Event Details Modal */
+.event-details-styled {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.event-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 2px solid var(--bg-light);
+  padding-bottom: 1rem;
+}
+
+.event-header h2 {
+  font-size: 1.5rem;
+  color: var(--text-dark);
+  margin: 0;
+  line-height: 1.2;
+}
+
+.event-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.info-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.info-label {
+  font-size: 0.85rem;
+  color: var(--text-gray);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-value {
+  font-size: 1rem;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.booking-actions {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.bookings-list-section {
+  /* margin-top: 2rem; Unnecessary as gap handles it */
+}
+
+.section-header {
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--bg-light);
+  padding-bottom: 0.5rem;
+}
+
+.section-header h2 {
+  color: var(--text-dark);
+  font-size: 1.25rem;
+}
+
+.bookings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.booking-item {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-left: 4px solid transparent;
+  border-radius: 8px;
+  padding: 1.25rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.booking-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.booking-info h3 {
+  margin: 0 0 0.5rem 0;
+  color: var(--text-dark);
+  font-size: 1.1rem;
+}
+
+.booking-info p {
+  margin: 0.25rem 0;
+  color: var(--text-gray);
+  font-size: 0.9rem;
+}
+
+.booking-info strong {
+  color: var(--text-dark);
+}
+
+.booking-date {
+  display: inline-block;
+  background-color: var(--bg-light);
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  color: var(--text-gray);
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+.status-badge {
+  padding: 0.35rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}

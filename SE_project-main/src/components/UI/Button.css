@@ -1,0 +1,70 @@
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  /* Updated to match cards */
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.98);
+  box-shadow: none;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary-red), var(--dark-red));
+  color: #FFFFFF;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, var(--dark-red), #900000);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 45, 45, 0.4);
+}
+
+.btn-secondary {
+  background: var(--bg-card);
+  color: var(--text-white);
+  border: 1px solid var(--border-gray);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: var(--bg-dark);
+  border-color: var(--primary-red);
+}
+
+.btn-success {
+  background: var(--success-green);
+  color: #FFFFFF;
+}
+
+.btn-success:hover:not(:disabled) {
+  background: #00a03e;
+  transform: translateY(-2px);
+}
+
+.btn-danger {
+  background: var(--error-red);
+  color: #FFFFFF;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: #cc0000;
+  transform: translateY(-2px);
+}
+
+.btn-full {
+  width: 100%;
+}

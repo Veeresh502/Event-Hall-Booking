@@ -1,0 +1,43 @@
+.select-group {
+  margin-bottom: 20px;
+}
+
+.select-label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text-gray);
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.select-field {
+  width: 100%;
+  padding: 12px 16px;
+  background: var(--bg-dark);
+  border: 1px solid var(--border-gray);
+  border-radius: 6px;
+  color: var(--text-white);
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.select-field:focus {
+  outline: none;
+  border-color: var(--primary-red);
+  box-shadow: 0 0 0 3px rgba(255, 45, 45, 0.1);
+}
+
+.select-field:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.select-field option {
+  background: var(--bg-dark);
+  color: var(--text-white);
+}
+
+.select-error {
+  border-color: var(--error-red);
+}

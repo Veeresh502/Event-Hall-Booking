@@ -1,0 +1,74 @@
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.input-field {
+  width: 100%;
+  padding: 24px 16px 8px 16px;
+  background: #f5f5f5;
+  /* Light gray background */
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  color: #333333;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  height: 56px;
+}
+
+.input-label {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  pointer-events: none;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  color: var(--text-gray);
+  font-size: 16px;
+  line-height: 1;
+}
+
+.input-field:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: var(--primary-red);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.input-field:focus~.input-label,
+.input-field:not(:placeholder-shown)~.input-label {
+  top: 8px;
+  font-size: 12px;
+  color: var(--primary-red);
+  font-weight: 600;
+}
+
+/* Hide placeholder when not focused so it doesn't clash with label */
+.input-field:not(:focus):placeholder-shown {
+  color: transparent;
+}
+
+.input-field:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.input-error {
+  border-color: var(--error-red);
+}
+
+.error-text {
+  display: block;
+  margin-top: 6px;
+  color: var(--error-red);
+  font-size: 13px;
+}
+
+/* Date and time inputs */
+.input-field[type="date"],
+.input-field[type="time"],
+.input-field[type="datetime-local"] {
+  color-scheme: dark;
+}
